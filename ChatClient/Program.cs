@@ -16,7 +16,6 @@ class Program
 
         NetworkStream stream = client.GetStream();
 
-        // listen for incoming messages
         _ = Task.Run(async () =>
         {
             byte[] buffer = new byte[1024];
@@ -28,7 +27,6 @@ class Program
             }
         });
 
-        // send messages
         while (true)
         {
             string? message = Console.ReadLine();

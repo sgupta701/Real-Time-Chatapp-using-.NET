@@ -21,7 +21,6 @@ namespace ChatGUIClient
         {
             InitializeComponent();
 
-            // First: perform server-based login
             var login = new LoginWindow();
             if (login.ShowDialog() == true)
             {
@@ -33,7 +32,6 @@ namespace ChatGUIClient
                 return;
             }
 
-            // Next: ask for other person's display name (as before)
             NameWindow nameWin = new NameWindow();
             if (nameWin.ShowDialog() == true)
             {
@@ -45,7 +43,6 @@ namespace ChatGUIClient
                 return;
             }
 
-            // Set window title to "yourname chat"
             this.Title = $"{userName} chat";
 
             ChatHeader.Text = otherUser;
@@ -60,7 +57,6 @@ namespace ChatGUIClient
             await client.ConnectAsync("127.0.0.1", 5000);
             stream = client.GetStream();
 
-            // Listen ONLY for incoming messages
             _ = Task.Run(async () =>
             {
                 byte[] buffer = new byte[4096];
@@ -78,7 +74,6 @@ namespace ChatGUIClient
                     string sender = full[..idx].Trim();
                     string text = full[(idx + 1)..].Trim();
 
-                    // ❗ Skip your own echoed messages (fixes duplicates)
                     if (sender == userName)
                         continue;
 
@@ -95,13 +90,13 @@ namespace ChatGUIClient
             var bubble = new Border
             {
                 Background = isOutgoing
-                    ? new SolidColorBrush(Color.FromRgb(220, 248, 198)) // outgoing green
-                    : Brushes.White,                                   // incoming white
+                    ? new SolidColorBrush(Color.FromRgb(220, 248, 198))
+                    : Brushes.White,                                 
                 CornerRadius = new CornerRadius(12),
                 Padding = new Thickness(10),
                 Margin = isOutgoing
-                    ? new Thickness(80, 6, 0, 6)   // right side
-                    : new Thickness(0, 6, 80, 6),  // left side
+                    ? new Thickness(80, 6, 0, 6)   
+                    : new Thickness(0, 6, 80, 6), 
                 HorizontalAlignment = isOutgoing
                     ? HorizontalAlignment.Right
                     : HorizontalAlignment.Left,
@@ -120,13 +115,11 @@ namespace ChatGUIClient
                 ChatScrollViewer.ScrollToEnd());
         }
 
-        // Send button handler from XAML
         private void SendButton_Click(object sender, RoutedEventArgs e)
         {
             SendMessage();
         }
 
-        // ENTER key sends message
         private void MessageBox_KeyDown(object sender, KeyEventArgs e)
         {
             if (e.Key == Key.Enter)
@@ -143,10 +136,8 @@ namespace ChatGUIClient
 
             string text = MessageBox.Text.Trim();
 
-            // Show instantly on YOUR screen
             AddMessageBubble($"You: {text}", isOutgoing: true);
 
-            // Send to server
             string framed = $"{userName}: {text}";
             byte[] data = Encoding.UTF8.GetBytes(framed);
             await stream.WriteAsync(data, 0, data.Length);
