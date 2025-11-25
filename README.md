@@ -6,7 +6,7 @@ This project is a lightweight real-time chat application built using
 It includes:
 
 - **A TCP Server**
-- **A WPF Chat Client** (with chat bubbles, auto-scroll, Enter-to-send, and username setup)
+- **A WPF Chat Client** 
 - **Login authentication (username + password)**
 
 The system supports multiple users connecting to the same server and exchanging messages instantly.
