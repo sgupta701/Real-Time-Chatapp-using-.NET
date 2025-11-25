@@ -1,0 +1,14 @@
+E:\chatapp\chatapp\ChatClient\bin\Debug\net10.0\ChatClient.exe
+E:\chatapp\chatapp\ChatClient\bin\Debug\net10.0\ChatClient.deps.json
+E:\chatapp\chatapp\ChatClient\bin\Debug\net10.0\ChatClient.runtimeconfig.json
+E:\chatapp\chatapp\ChatClient\bin\Debug\net10.0\ChatClient.dll
+E:\chatapp\chatapp\ChatClient\bin\Debug\net10.0\ChatClient.pdb
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\ChatClient.GeneratedMSBuildEditorConfig.editorconfig
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\ChatClient.AssemblyInfoInputs.cache
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\ChatClient.AssemblyInfo.cs
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\ChatClient.csproj.CoreCompileInputs.cache
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\ChatClient.dll
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\refint\ChatClient.dll
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\ChatClient.pdb
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\ChatClient.genruntimeconfig.cache
+E:\chatapp\chatapp\ChatClient\obj\Debug\net10.0\ref\ChatClient.dll

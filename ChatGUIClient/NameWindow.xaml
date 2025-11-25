@@ -1,0 +1,19 @@
+<!-- ChatGUIClient/NameWindow.xaml -->
+<Window x:Class="ChatGUIClient.NameWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Chat Setup" Height="220" Width="360"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="Your Name" FontSize="16" Margin="0,0,0,6"/>
+            <TextBox x:Name="NameBox" Height="32" FontSize="14"/>
+
+            <TextBlock Text="Friend's Name (displayed in header)" FontSize="16" Margin="0,10,0,6"/>
+            <TextBox x:Name="OtherBox" Height="32" FontSize="14"/>
+
+            <Button Content="Start Chat" Height="36" Margin="0,12,0,0" Click="Start_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
