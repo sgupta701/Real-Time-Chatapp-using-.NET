@@ -13,7 +13,7 @@ The system supports multiple users connecting to the same server and exchanging 
 
 ---
 
-## 🚀 Features
+## Features
 
 ### ✔ Login System (Server-Based)
 Before joining the chat, users must log in using:
@@ -38,7 +38,7 @@ Only authenticated users are allowed to access the chat window.
 
 
 
-### ✔ Chat Setup
+### Chat Setup
 - Set up both chats after logging in
 
 <p align="center">
@@ -53,13 +53,13 @@ Only authenticated users are allowed to access the chat window.
   <em>Img 4: Chat Setup User2</em>
 </p>
 
-### ✔ GUI Chat Client (WPF)
+### GUI Chat Client (WPF)
 - Chat bubbles (left = incoming, right = outgoing)  
 - Auto scroll  
 - Clean UI  
 - Enter key to send  
 
-### ✔ Real-Time Messaging
+### Real-Time Messaging
 Messages are sent through a central TCP server and broadcast to all connected clients.
 
 <p align="center">
@@ -80,7 +80,7 @@ Any number of clients can connect to the same server.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 chatapp/
@@ -106,7 +106,7 @@ chatapp/
 
 ---
 
-## 🏃 How to Run
+## How to Run
 
 ### 1. Start the Server
 
@@ -154,7 +154,7 @@ Then begin chatting.
 
 ---
 
-## 🔒 Login Implementation Overview
+## Login Implementation Overview
 
 - The server maintains a simple credential store (dictionary/file/db)
 - When the client connects, it sends:  
