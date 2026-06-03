@@ -4,7 +4,7 @@ This project is a lightweight real-time chat application built using
 **C#**, **.NET**, **TCP sockets**, and a **WPF-based GUI**.
 
 It includes:
-
+ 
 - **A TCP Server**
 - **A WPF Chat Client** 
 - **Login authentication (username + password)**
